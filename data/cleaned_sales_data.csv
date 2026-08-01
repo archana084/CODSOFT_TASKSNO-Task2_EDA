@@ -1,0 +1,251 @@
+OrderID,CustomerName,Age,Gender,City,Category,Product,Price,Quantity,OrderDate,TotalAmount
+1208,Myra Iyer,39,Male,Hyderabad,Furniture,Office Chair,34937.08,3,2024-09-16,104811.24
+1023,Pari Iyer,25,Male,Hyderabad,Clothing,Jacket,12931.68,1,2024-11-14,12931.68
+1133,Pari Sharma,24,Female,Bangalore,Grocery,Cooking Oil,7414.22,2,2023-03-22,14828.44
+1103,Reyansh Iyer,29,Male,Bangalore,Toys,Lego Set,8095.0,1,2024-11-28,8095.0
+1058,Krishna Singh,21,Male,Hyderabad,Furniture,Study Table,18952.68,2,2023-10-17,37905.36
+1169,Aadhya Menon,26,Male,Delhi,Clothing,Shoes,21387.32,1,2023-03-01,21387.32
+1003,Aadhya Nair,34,Male,Bangalore,Grocery,Rice 5kg,4309.65,1,2024-04-15,4309.65
+1198,Diya Rao,23,Female,Pune,Grocery,Rice 5kg,13616.84,1,2024-11-24,13616.84
+1025,Arjun Sharma,22,Female,Pune,Grocery,Rice 5kg,309.02,1,2024-07-18,309.02
+1161,Pari Menon,46,Female,Hyderabad,Books,Textbook,23392.215,2,2023-01-04,46784.43
+1112,Myra Sharma,43,Male,Mumbai,Furniture,Bookshelf,12929.02,2,2024-04-25,25858.04
+1134,Ishaan Singh,34,Male,Chennai,Books,Comic,4340.26,1,2024-11-05,4340.26
+1162,Isha Verma,19,Female,Delhi,Toys,Lego Set,24421.18,1,2023-02-02,24421.18
+1121,Diya Singh,38,Male,Bangalore,Toys,Puzzle,44139.74,1,2023-02-07,44139.74
+1100,Vivaan Menon,18,Female,Hyderabad,Grocery,Tea Powder,25866.98,1,2023-11-29,25866.98
+1214,Vivaan Verma,57,Male,Pune,Electronics,Headphones,41835.06,4,2023-07-27,167340.24
+1116,Reyansh Reddy,19,Male,Kolkata,Toys,Lego Set,34184.03,1,2023-09-20,34184.03
+1151,Navya Patel,32,Male,Hyderabad,Toys,Action Figure,10271.37,1,2023-04-13,10271.37
+1123,Vivaan Nair,34,Male,Delhi,Furniture,Study Table,33487.35,1,2024-05-24,33487.35
+1004,Saanvi Verma,52,Male,Delhi,Books,Novel,31750.05,1,2023-08-27,31750.05
+1221,Rohan Rao,57,Female,Hyderabad,Books,Novel,44411.68,4,2024-01-10,177646.72
+1051,Myra Sharma,22,Male,Mumbai,Furniture,Bookshelf,11062.24,3,2024-03-11,33186.72
+1092,Aditya Verma,22,Male,Pune,Electronics,Laptop,36557.85,3,2024-11-17,109673.55
+1075,Riya Reddy,21,Female,Delhi,Books,Textbook,28806.4,2,2024-01-29,57612.8
+1114,Anika Nair,52,Male,Hyderabad,Electronics,Laptop,3911.8,4,2023-04-04,15647.2
+1245,Anika Singh,36,Male,Kolkata,Electronics,Headphones,26337.46,1,2023-01-01,26337.46
+1248,Krishna Singh,61,Female,Delhi,Clothing,Shoes,36678.27,1,2023-01-02,36678.27
+1081,Diya Verma,60,Male,Kolkata,Electronics,Smartwatch,39807.93,1,2024-10-12,39807.93
+1140,Kabir Rao,55,Male,Kolkata,Grocery,Rice 5kg,38145.68,4,2024-01-10,152582.72
+1122,Ishaan Sharma,29,Male,Chennai,Grocery,Tea Powder,44512.15,2,2023-10-20,89024.3
+1097,Krishna Patel,20,Female,Hyderabad,Grocery,Tea Powder,29837.95,1,2023-12-20,29837.95
+1244,Diya Reddy,28,Male,Chennai,Toys,Action Figure,16241.42,1,2024-07-30,16241.42
+1071,Aarav Reddy,43,Male,Bangalore,Electronics,Charger,35201.41,1,2023-12-03,35201.41
+1194,Myra Patel,47,Female,Delhi,Books,Comic,41568.78,3,2024-07-03,124706.34
+1129,Anika Gupta,24,Male,Hyderabad,Furniture,Office Chair,40455.75,3,2024-11-14,121367.25
+1232,Kabir Verma,30,Female,Mumbai,Furniture,Study Table,43259.15,1,2023-08-26,43259.15
+1099,Reyansh Iyer,35,Male,Hyderabad,Electronics,Charger,33653.58,3,2023-03-15,100960.74
+1012,Sai Nair,36,Male,Hyderabad,Clothing,Shoes,42620.68,1,2023-05-12,42620.68
+1068,Ananya Singh,34,Male,Hyderabad,Grocery,Snacks Pack,37710.8,1,2024-07-05,37710.8
+1209,Krishna Patel,25,Male,Bangalore,Clothing,T-Shirt,25717.83,2,2023-10-24,51435.66
+1089,Vivaan Rao,42,Female,Hyderabad,Furniture,Bookshelf,40950.08,1,2023-05-10,40950.08
+1079,Pari Singh,34,Male,Bangalore,Grocery,Tea Powder,43537.18,1,2023-03-19,43537.18
+1226,Arjun Verma,18,Male,Pune,Grocery,Rice 5kg,11943.29,3,2023-02-26,35829.87
+1047,Diya Verma,49,Female,Chennai,Electronics,Charger,37031.54,1,2023-06-06,37031.54
+1215,Kabir Reddy,34,Male,Delhi,Grocery,Rice 5kg,16827.19,2,2023-08-28,33654.38
+1102,Ananya Reddy,21,Female,Hyderabad,Books,Comic,8846.58,1,2023-08-30,8846.58
+1239,Reyansh Verma,38,Male,Hyderabad,Furniture,Office Chair,7684.32,1,2024-01-27,7684.32
+1096,Aditya Singh,30,Female,Pune,Furniture,Study Table,7209.81,1,2023-02-23,7209.81
+1008,Isha Menon,54,Female,Delhi,Clothing,Jeans,25717.83,1,2023-06-06,25717.83
+1061,Navya Sharma,44,Female,Chennai,Books,Textbook,1310.04,1,2024-11-19,1310.04
+1130,Aditya Singh,51,Male,Chennai,Clothing,Jeans,35747.28,1,2023-08-31,35747.28
+1163,Aadhya Reddy,25,Male,Pune,Grocery,Tea Powder,20266.89,1,2024-10-31,20266.89
+1180,Rohan Iyer,60,Male,Hyderabad,Toys,Action Figure,34217.43,1,2024-10-14,34217.43
+1166,Rohan Gupta,21,Male,Hyderabad,Furniture,Bookshelf,30290.26,1,2023-08-28,30290.26
+1142,Saanvi Nair,38,Female,Delhi,Clothing,Jeans,25717.83,1,2023-05-21,25717.83
+1067,Aadhya Rao,47,Male,Pune,Books,Novel,17353.83,1,2023-10-10,17353.83
+1087,Diya Gupta,54,Male,Hyderabad,Clothing,Jacket,2500.1,1,2024-04-04,2500.1
+1009,Aadhya Patel,21,Female,Delhi,Books,Textbook,23880.78,1,2024-11-29,23880.78
+1091,Aadhya Rao,31,Female,Chennai,Furniture,Study Table,18807.14,3,2023-06-06,56421.42
+1028,Aarav Reddy,64,Male,Pune,Toys,Action Figure,36512.11,1,2024-04-26,36512.11
+1066,Riya Sharma,52,Female,Hyderabad,Clothing,T-Shirt,20845.94,2,2024-06-05,41691.88
+1053,Anika Iyer,63,Female,Hyderabad,Books,Textbook,44125.9,2,2023-01-15,88251.8
+1063,Diya Menon,38,Male,Hyderabad,Clothing,Jacket,18612.28,1,2024-04-10,18612.28
+1201,Riya Reddy,40,Male,Bangalore,Furniture,Office Chair,11916.55,4,2024-09-17,47666.2
+1235,Krishna Rao,46,Male,Pune,Electronics,Smartwatch,16219.19,1,2023-04-03,16219.19
+1139,Anika Singh,46,Female,Chennai,Furniture,Office Chair,4188.7,3,2023-02-19,12566.1
+1085,Aditya Gupta,58,Female,Hyderabad,Electronics,Laptop,11074.07,2,2024-08-23,22148.14
+1005,Saanvi Iyer,46,Female,Delhi,Clothing,Jacket,16083.89,1,2024-09-15,16083.89
+1157,Myra Iyer,38,Male,Hyderabad,Grocery,Snacks Pack,31220.67,4,2024-05-29,124882.68
+1082,Kabir Menon,24,Male,Hyderabad,Electronics,Laptop,44817.34,4,2024-04-09,179269.36
+1032,Aditya Nair,56,Male,Hyderabad,Toys,Puzzle,22894.44,1,2023-07-16,22894.44
+1211,Anika Reddy,53,Female,Mumbai,Toys,Puzzle,16976.48,4,2024-06-11,67905.92
+1095,Aarav Reddy,34,Female,Chennai,Grocery,Snacks Pack,423.84,1,2024-10-10,423.84
+1014,Sai Gupta,31,Male,Chennai,Electronics,Smartwatch,26337.46,1,2023-08-23,26337.46
+1175,Ananya Gupta,41,Female,Mumbai,Furniture,Bookshelf,29509.17,1,2024-04-16,29509.17
+1010,Ananya Verma,35,Female,Bangalore,Furniture,Office Chair,42928.64,1,2024-06-03,42928.64
+1019,Arjun Rao,35,Female,Kolkata,Clothing,Jeans,13457.35,3,2023-02-28,40372.05
+1059,Aditya Gupta,33,Male,Bangalore,Furniture,Office Chair,24573.62,1,2023-03-03,24573.62
+1223,Aadhya Menon,22,Female,Bangalore,Grocery,Rice 5kg,14049.32,3,2024-02-05,42147.96
+1249,Isha Sharma,28,Female,Chennai,Books,Novel,28838.16,1,2023-09-01,28838.16
+1178,Aarav Sharma,51,Female,Pune,Electronics,Headphones,23894.38,4,2023-07-03,95577.52
+1015,Vivaan Nair,21,Female,Mumbai,Grocery,Tea Powder,9758.52,1,2023-09-06,9758.52
+1041,Kabir Menon,43,Female,Mumbai,Furniture,Office Chair,12391.15,4,2023-06-19,49564.6
+1046,Aditya Patel,61,Male,Mumbai,Electronics,Laptop,38285.65,1,2023-12-22,38285.65
+1185,Arjun Rao,48,Male,Delhi,Books,Textbook,19518.38,2,2023-09-10,39036.76
+1033,Saanvi Reddy,56,Female,Chennai,Furniture,Bookshelf,37542.57,3,2024-04-21,112627.71
+1078,Vivaan Iyer,45,Male,Delhi,Toys,Lego Set,4192.48,1,2024-07-06,4192.48
+1158,Sai Iyer,40,Female,Mumbai,Clothing,Jeans,21596.46,1,2024-07-04,21596.46
+1179,Sai Singh,26,Male,Bangalore,Books,Comic,11470.96,4,2024-04-15,45883.84
+1172,Aarav Gupta,29,Female,Hyderabad,Toys,Puzzle,41162.69,2,2024-07-19,82325.38
+1029,Ishaan Rao,39,Male,Mumbai,Clothing,T-Shirt,29752.49,2,2023-12-26,59504.98
+1064,Ananya Iyer,37,Male,Delhi,Books,Novel,29646.07,3,2024-09-29,88938.21
+1083,Riya Menon,54,Female,Bangalore,Furniture,Bookshelf,4591.12,1,2024-01-15,4591.12
+1159,Rohan Patel,22,Female,Pune,Books,Comic,16376.05,2,2024-08-09,32752.1
+1229,Arjun Verma,53,Male,Hyderabad,Books,Comic,40602.05,4,2023-03-12,162408.2
+1016,Aadhya Gupta,23,Male,Pune,Grocery,Tea Powder,21293.27,1,2023-03-04,21293.27
+1042,Reyansh Patel,51,Male,Delhi,Books,Comic,29885.54,1,2023-02-21,29885.54
+1109,Diya Iyer,58,Female,Delhi,Clothing,Shoes,31941.21,3,2023-05-11,95823.63
+1203,Ananya Verma,32,Male,Hyderabad,Clothing,Jacket,31250.63,4,2024-03-09,125002.52
+1037,Reyansh Rao,59,Female,Chennai,Furniture,Bookshelf,36703.04,1,2023-06-12,36703.04
+1115,Myra Nair,18,Female,Hyderabad,Furniture,Bookshelf,16922.17,3,2023-04-12,50766.51
+1246,Navya Gupta,25,Male,Bangalore,Grocery,Rice 5kg,1132.79,3,2023-03-16,3398.37
+1237,Aarav Menon,45,Female,Mumbai,Electronics,Charger,4720.54,2,2023-05-14,9441.08
+1052,Diya Rao,34,Male,Mumbai,Clothing,T-Shirt,32499.6,1,2023-07-16,32499.6
+1222,Anika Verma,18,Female,Hyderabad,Electronics,Laptop,9826.07,2,2024-10-05,19652.14
+1228,Anika Nair,41,Male,Bangalore,Electronics,Smartwatch,36169.73,2,2024-03-02,72339.46
+1183,Isha Reddy,62,Male,Delhi,Electronics,Laptop,7435.89,3,2024-01-29,22307.67
+1110,Aadhya Singh,40,Male,Delhi,Grocery,Cooking Oil,42809.94,1,2023-06-08,42809.94
+1086,Rohan Nair,26,Male,Hyderabad,Grocery,Cooking Oil,44440.6,1,2023-05-15,44440.6
+1098,Sai Iyer,60,Female,Kolkata,Books,Comic,13982.61,2,2023-11-05,27965.22
+1236,Kabir Patel,19,Male,Chennai,Clothing,T-Shirt,32045.41,2,2023-09-24,64090.82
+1238,Saanvi Nair,60,Female,Hyderabad,Books,Comic,23392.215,1,2023-07-22,23392.22
+1126,Aditya Menon,40,Female,Bangalore,Electronics,Smartphone,38212.82,2,2024-10-22,76425.64
+1127,Diya Menon,53,Male,Bangalore,Toys,Puzzle,42704.74,3,2024-02-12,128114.22
+1188,Saanvi Sharma,35,Female,Delhi,Electronics,Smartwatch,40748.56,4,2023-06-23,162994.24
+1189,Arjun Iyer,34,Female,Bangalore,Electronics,Smartphone,19645.23,2,2023-09-10,39290.46
+1216,Aditya Verma,38,Male,Kolkata,Electronics,Smartphone,26776.53,3,2023-05-04,80329.59
+1227,Isha Reddy,40,Male,Mumbai,Electronics,Smartwatch,30384.3,1,2023-09-08,30384.3
+1038,Myra Iyer,32,Male,Mumbai,Books,Textbook,23392.215,2,2023-08-29,46784.43
+1205,Anika Reddy,29,Male,Delhi,Books,Comic,29440.18,1,2024-05-15,29440.18
+1181,Krishna Verma,48,Male,Pune,Toys,Puzzle,25528.67,1,2023-08-24,25528.67
+1195,Sai Gupta,59,Female,Delhi,Clothing,Shoes,2136.71,3,2024-03-16,6410.13
+1105,Myra Sharma,20,Male,Chennai,Electronics,Headphones,27733.13,1,2024-04-05,27733.13
+1106,Ananya Patel,47,Female,Bangalore,Electronics,Charger,4792.06,1,2023-02-10,4792.06
+1167,Vivaan Reddy,49,Male,Mumbai,Toys,Action Figure,14452.83,2,2023-05-27,28905.66
+1146,Vivaan Patel,61,Male,Bangalore,Electronics,Charger,14219.11,1,2023-03-05,14219.11
+1050,Navya Iyer,52,Male,Hyderabad,Clothing,T-Shirt,10974.82,1,2024-10-23,10974.82
+1149,Anika Nair,52,Male,Mumbai,Grocery,Rice 5kg,25870.43,3,2023-05-30,77611.29
+1006,Riya Gupta,27,Female,Delhi,Grocery,Cooking Oil,30854.95,1,2023-11-20,30854.95
+1018,Vivaan Singh,38,Male,Mumbai,Clothing,Saree,21931.0,4,2023-01-03,87724.0
+1170,Aadhya Singh,50,Male,Delhi,Clothing,Jacket,9269.65,1,2024-07-02,9269.65
+1117,Reyansh Singh,63,Female,Hyderabad,Furniture,Office Chair,34961.34,1,2023-03-06,34961.34
+1165,Rohan Gupta,46,Male,Bangalore,Grocery,Cooking Oil,42192.85,4,2024-09-21,168771.4
+1107,Myra Rao,50,Female,Bangalore,Grocery,Snacks Pack,41319.46,1,2024-10-08,41319.46
+1135,Isha Sharma,18,Male,Hyderabad,Toys,Action Figure,12019.82,1,2024-05-24,12019.82
+1171,Vivaan Iyer,41,Female,Hyderabad,Electronics,Smartphone,36238.58,2,2023-12-07,72477.16
+1065,Myra Sharma,30,Male,Bangalore,Grocery,Tea Powder,21293.27,2,2023-06-12,42586.54
+1027,Diya Gupta,60,Male,Hyderabad,Grocery,Tea Powder,43826.59,1,2023-07-01,43826.59
+1148,Navya Rao,29,Male,Mumbai,Books,Textbook,10235.29,2,2024-05-15,20470.58
+1199,Rohan Singh,28,Female,Bangalore,Grocery,Tea Powder,43137.05,4,2024-02-10,172548.2
+1243,Pari Nair,54,Male,Bangalore,Electronics,Smartphone,29610.37,1,2023-08-13,29610.37
+1233,Diya Rao,64,Male,Hyderabad,Books,Novel,28729.12,1,2023-08-31,28729.12
+1118,Anika Patel,51,Male,Hyderabad,Books,Novel,23392.215,3,2023-09-04,70176.64
+1154,Kabir Patel,55,Male,Chennai,Grocery,Tea Powder,44511.11,1,2023-10-07,44511.11
+1247,Saanvi Patel,23,Male,Chennai,Grocery,Cooking Oil,43917.35,1,2024-10-26,43917.35
+1030,Riya Nair,18,Male,Mumbai,Clothing,Shoes,43319.66,3,2024-03-22,129958.98
+1080,Rohan Menon,52,Male,Hyderabad,Furniture,Office Chair,12010.97,2,2024-08-21,24021.94
+1141,Saanvi Sharma,53,Female,Bangalore,Grocery,Snacks Pack,3447.9,1,2023-05-12,3447.9
+1132,Aadhya Patel,21,Male,Chennai,Toys,Lego Set,20331.36,1,2023-05-13,20331.36
+1040,Aadhya Sharma,30,Male,Pune,Furniture,Bookshelf,67626.27625,1,2023-01-07,67626.28
+1155,Sai Nair,27,Female,Pune,Toys,Puzzle,67626.27625,2,2023-06-29,135252.55
+1055,Myra Nair,28,Male,Mumbai,Furniture,Office Chair,18952.68,1,2023-06-05,18952.68
+1044,Diya Gupta,58,Male,Hyderabad,Electronics,Smartphone,9091.33,1,2024-07-31,9091.33
+1187,Arjun Verma,25,Male,Bangalore,Furniture,Study Table,25130.78,1,2024-09-03,25130.78
+1049,Rohan Rao,53,Female,Delhi,Grocery,Rice 5kg,22319.65,2,2023-12-15,44639.3
+1200,Navya Gupta,45,Female,Pune,Furniture,Office Chair,31757.39,1,2024-08-14,31757.39
+1060,Kabir Patel,64,Male,Chennai,Furniture,Office Chair,21171.1,1,2024-03-24,21171.1
+1144,Pari Singh,51,Female,Chennai,Furniture,Office Chair,16670.85,1,2024-09-03,16670.85
+1054,Arjun Sharma,20,Female,Chennai,Toys,Lego Set,28758.45,2,2024-04-25,57516.9
+1021,Isha Gupta,54,Female,Hyderabad,Books,Novel,18952.24,2,2024-11-16,37904.48
+1125,Kabir Rao,55,Female,Pune,Clothing,Saree,15916.88,4,2023-10-09,63667.52
+1250,Ananya Reddy,57,Male,Chennai,Furniture,Office Chair,18952.68,2,2023-04-21,37905.36
+1174,Diya Nair,43,Male,Mumbai,Toys,Lego Set,877.46,2,2023-06-06,1754.92
+1077,Navya Rao,35,Male,Mumbai,Books,Textbook,9972.35,1,2024-10-05,9972.35
+1217,Reyansh Rao,21,Male,Delhi,Electronics,Headphones,4778.59,1,2024-10-18,4778.59
+1108,Aditya Nair,23,Female,Delhi,Grocery,Snacks Pack,32609.45,3,2023-03-25,97828.35
+1206,Aditya Patel,18,Male,Mumbai,Grocery,Rice 5kg,12477.15,1,2024-07-16,12477.15
+1013,Riya Reddy,33,Female,Pune,Clothing,Shoes,34023.64,3,2024-03-24,102070.92
+1017,Ananya Verma,32,Male,Bangalore,Books,Textbook,6437.18,1,2024-03-29,6437.18
+1048,Krishna Singh,58,Male,Kolkata,Furniture,Study Table,37184.2,1,2023-10-13,37184.2
+1191,Aadhya Patel,25,Male,Chennai,Books,Comic,9158.19,2,2024-10-10,18316.38
+1120,Diya Iyer,64,Male,Delhi,Electronics,Laptop,10964.5,3,2023-05-17,32893.5
+1022,Rohan Iyer,42,Male,Chennai,Furniture,Study Table,18952.68,1,2023-03-17,18952.68
+1147,Pari Gupta,52,Male,Kolkata,Books,Textbook,14221.8,3,2024-11-23,42665.4
+1213,Ishaan Menon,30,Female,Mumbai,Grocery,Snacks Pack,15298.32,3,2024-11-29,45894.96
+1131,Aarav Nair,52,Female,Delhi,Furniture,Bookshelf,18952.68,4,2024-05-05,75810.72
+1220,Ishaan Singh,55,Female,Bangalore,Toys,Puzzle,13405.06,1,2024-01-31,13405.06
+1242,Anika Singh,48,Male,Hyderabad,Grocery,Tea Powder,12279.04,2,2023-03-01,24558.08
+1074,Aditya Patel,41,Female,Mumbai,Furniture,Bookshelf,6568.83,1,2024-04-21,6568.83
+1031,Saanvi Patel,29,Male,Hyderabad,Toys,Puzzle,225.85,2,2024-01-08,451.7
+1225,Sai Sharma,62,Male,Hyderabad,Clothing,Saree,42892.78,1,2024-01-16,42892.78
+1034,Myra Gupta,49,Female,Bangalore,Toys,Lego Set,12877.82,2,2024-11-19,25755.64
+1234,Arjun Nair,42,Female,Chennai,Grocery,Tea Powder,12347.22,1,2023-06-09,12347.22
+1218,Aditya Singh,53,Male,Bangalore,Furniture,Study Table,32551.08,1,2023-08-11,32551.08
+1156,Aadhya Singh,37,Male,Delhi,Toys,Lego Set,8437.44,2,2024-01-28,16874.88
+1124,Pari Iyer,22,Female,Pune,Electronics,Charger,27170.03,1,2023-12-02,27170.03
+1164,Sai Reddy,51,Female,Hyderabad,Clothing,Jeans,37591.75,4,2024-06-28,150367.0
+1101,Navya Rao,61,Male,Hyderabad,Furniture,Office Chair,11062.74,2,2023-12-14,22125.48
+1150,Vivaan Iyer,62,Male,Delhi,Furniture,Bookshelf,11651.51,2,2023-05-21,23303.02
+1204,Anika Singh,61,Female,Bangalore,Books,Novel,22110.44,1,2024-01-03,22110.44
+1152,Aarav Singh,27,Female,Kolkata,Furniture,Bookshelf,9095.6,1,2024-10-29,9095.6
+1241,Riya Rao,20,Male,Mumbai,Furniture,Office Chair,18952.68,1,2024-01-27,18952.68
+1062,Isha Sharma,28,Female,Hyderabad,Toys,Puzzle,41235.86,1,2023-04-04,41235.86
+1210,Pari Verma,25,Male,Pune,Electronics,Laptop,39037.08,3,2023-09-11,117111.24
+1036,Saanvi Gupta,26,Female,Hyderabad,Electronics,Charger,9965.02,2,2023-05-05,19930.04
+1011,Kabir Singh,55,Male,Bangalore,Grocery,Cooking Oil,24341.15,3,2024-05-15,73023.45
+1231,Ishaan Singh,32,Male,Hyderabad,Furniture,Office Chair,10599.95,3,2023-01-02,31799.85
+1072,Ananya Rao,51,Male,Hyderabad,Clothing,Jacket,44884.55,1,2024-03-30,44884.55
+1240,Krishna Nair,30,Male,Mumbai,Grocery,Tea Powder,39771.56,2,2024-05-25,79543.12
+1094,Rohan Verma,39,Male,Delhi,Electronics,Laptop,25898.39,1,2024-09-15,25898.39
+1160,Krishna Nair,50,Female,Hyderabad,Toys,Lego Set,32303.77,1,2024-04-09,32303.77
+1119,Krishna Verma,50,Male,Hyderabad,Books,Comic,22903.65,1,2023-02-14,22903.65
+1145,Arjun Patel,53,Male,Hyderabad,Books,Textbook,7797.47,1,2024-11-28,7797.47
+1224,Kabir Menon,63,Male,Mumbai,Electronics,Smartphone,4016.64,2,2024-11-13,8033.28
+1002,Aditya Gupta,31,Female,Hyderabad,Books,Novel,32263.48,2,2023-01-07,64526.96
+1084,Myra Rao,32,Male,Delhi,Electronics,Laptop,24569.29,2,2023-05-06,49138.58
+1196,Aarav Verma,33,Male,Hyderabad,Toys,Action Figure,25176.0,1,2024-11-26,25176.0
+1088,Pari Patel,23,Female,Hyderabad,Clothing,Shoes,2094.92,1,2024-10-20,2094.92
+1138,Rohan Reddy,23,Male,Chennai,Furniture,Bookshelf,18903.34,3,2023-07-14,56710.02
+1039,Ananya Nair,51,Male,Bangalore,Clothing,Jeans,17329.13,3,2024-07-09,51987.39
+1207,Isha Verma,34,Male,Delhi,Books,Novel,34236.19,2,2023-11-01,68472.38
+1202,Isha Verma,39,Male,Pune,Books,Novel,36646.16,1,2024-11-19,36646.16
+1230,Kabir Iyer,37,Male,Pune,Electronics,Laptop,9150.1,1,2024-01-13,9150.1
+1035,Rohan Gupta,26,Male,Hyderabad,Clothing,Saree,27565.64,2,2024-01-29,55131.28
+1193,Myra Iyer,61,Male,Pune,Toys,Puzzle,6392.18,4,2024-01-22,25568.72
+1190,Navya Patel,29,Female,Hyderabad,Clothing,Jacket,453.52,3,2024-03-26,1360.56
+1113,Diya Patel,45,Female,Chennai,Furniture,Bookshelf,23806.57,1,2023-09-14,23806.57
+1182,Isha Rao,34,Male,Hyderabad,Toys,Puzzle,21612.9,3,2023-01-17,64838.7
+1184,Aditya Singh,64,Male,Hyderabad,Electronics,Charger,10561.66,4,2023-12-01,42246.64
+1153,Riya Sharma,28,Female,Bangalore,Electronics,Charger,35490.03,2,2023-02-08,70980.06
+1057,Isha Menon,36,Female,Hyderabad,Books,Comic,4600.63,1,2023-06-10,4600.63
+1070,Anika Menon,41,Female,Bangalore,Furniture,Office Chair,5812.15,1,2023-04-13,5812.15
+1192,Isha Gupta,37,Female,Mumbai,Furniture,Study Table,5257.87,1,2024-04-17,5257.87
+1045,Myra Iyer,40,Male,Hyderabad,Clothing,Jacket,4998.23,4,2024-02-11,19992.92
+1020,Isha Rao,49,Male,Hyderabad,Clothing,T-Shirt,43240.93,2,2024-02-18,86481.86
+1007,Arjun Verma,30,Female,Chennai,Clothing,Saree,17894.09,2,2024-07-28,35788.18
+1056,Isha Iyer,22,Male,Hyderabad,Books,Textbook,27343.35,1,2024-03-29,27343.35
+1076,Sai Gupta,41,Female,Delhi,Books,Textbook,44672.24,2,2023-01-09,89344.48
+1001,Sai Sharma,64,Male,Mumbai,Clothing,Jeans,33180.73,4,2023-02-02,132722.92
+1173,Kabir Menon,46,Female,Delhi,Grocery,Snacks Pack,16280.06,1,2023-11-24,16280.06
+1136,Kabir Rao,32,Male,Delhi,Grocery,Tea Powder,3422.84,2,2023-12-15,6845.68
+1128,Arjun Gupta,24,Male,Bangalore,Furniture,Bookshelf,17506.38,1,2023-08-08,17506.38
+1177,Aarav Menon,25,Male,Mumbai,Electronics,Smartphone,559.99,1,2024-11-06,559.99
+1069,Diya Nair,52,Male,Delhi,Furniture,Study Table,39151.64,4,2023-02-14,156606.56
+1168,Aadhya Iyer,34,Male,Bangalore,Toys,Action Figure,19309.95,4,2024-06-21,77239.8
+1137,Ananya Nair,63,Male,Delhi,Furniture,Office Chair,34265.83,1,2023-10-01,34265.83
+1219,Sai Reddy,24,Female,Delhi,Grocery,Tea Powder,14255.49,2,2023-01-28,28510.98
+1043,Saanvi Nair,30,Female,Chennai,Grocery,Tea Powder,12629.81,1,2023-01-20,12629.81
+1111,Kabir Verma,49,Male,Hyderabad,Electronics,Laptop,39456.22,1,2024-10-01,39456.22
+1090,Navya Patel,52,Female,Chennai,Furniture,Bookshelf,23945.47,1,2024-11-01,23945.47
+1073,Kabir Sharma,19,Male,Hyderabad,Grocery,Snacks Pack,16961.62,1,2023-06-24,16961.62
+1024,Sai Reddy,33,Male,Hyderabad,Toys,Action Figure,7121.84,2,2024-06-01,14243.68
+1143,Anika Singh,46,Male,Hyderabad,Clothing,Jacket,41921.89,2,2024-08-30,83843.78
+1186,Aditya Iyer,26,Female,Bangalore,Toys,Puzzle,21612.9,2,2024-03-31,43225.8
+1093,Aadhya Nair,59,Male,Pune,Toys,Lego Set,43582.68,2,2023-06-08,87165.36
+1104,Ananya Reddy,45,Male,Kolkata,Furniture,Bookshelf,18952.68,1,2023-11-14,18952.68
+1212,Diya Rao,48,Male,Hyderabad,Toys,Lego Set,32932.3,1,2024-07-01,32932.3
+1026,Riya Sharma,24,Male,Bangalore,Books,Novel,37581.59,2,2024-01-09,75163.18
+1197,Diya Sharma,47,Male,Chennai,Furniture,Office Chair,5355.71,1,2023-07-31,5355.71
+1176,Diya Reddy,25,Female,Kolkata,Clothing,Shoes,44566.01,1,2024-11-15,44566.01
